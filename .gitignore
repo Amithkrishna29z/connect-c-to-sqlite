@@ -1,0 +1,6 @@
+# build output
+main.exe
+*.o
+
+# runtime database (recreated on run)
+toy.db
